@@ -1,0 +1,5 @@
+{
+  "name": "PontoMaster - Grupo SSI",
+  "description": "Sistema de controle de ponto e banco de horas para o Grupo SSI. Permite registro de jornada, ajustes e relatórios.",
+  "requestFramePermissions": []
+}
